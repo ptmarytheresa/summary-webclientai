@@ -1,0 +1,5 @@
+package com.stackroute.summaryapp.dto1;
+
+public record UserConversation() {
+
+}
